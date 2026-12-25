@@ -1,0 +1,385 @@
+import type { Category, Product } from "@/types/store"
+
+export type { Category, Product }
+
+export const CATEGORIES: Category[] = [
+  "All",
+  "Atta & Rice",
+  "Oil & Refine",
+  "Sabun & Care",
+  "Dairy & Chai",
+  "Snacks",
+]
+
+export const CATEGORY_IMAGES: Record<Exclude<Category, "All">, string> = {
+  "Atta & Rice": "/images/cat-staples.jpg",
+  "Oil & Refine": "/images/cat-staples.jpg",
+  "Sabun & Care": "/images/cat-household.jpg",
+  "Dairy & Chai": "/images/cat-dairy.jpg",
+  Snacks: "/images/cat-snacks.jpg",
+}
+
+export const PRODUCTS: Product[] = [
+  // Atta & Rice
+  {
+    id: "chakki-atta",
+    name: "Chakki Fresh Atta",
+    unit: "5 kg",
+    price: 245,
+    mrp: 275,
+    category: "Atta & Rice",
+    rating: 4.8,
+    reviews: 214,
+    section: "bestseller",
+    description:
+      "100% whole wheat chakki-ground atta for soft, fluffy rotis every day.",
+    variants: [
+      { label: "5 kg", price: 245, mrp: 275 },
+      { label: "10 kg", price: 475, mrp: 540 },
+    ],
+  },
+  {
+    id: "basmati-rice",
+    name: "Aged Basmati Rice",
+    unit: "1 kg",
+    price: 135,
+    mrp: 160,
+    category: "Atta & Rice",
+    rating: 4.7,
+    reviews: 148,
+    section: "bestseller",
+    description:
+      "Long-grain aged basmati rice with rich aroma, ideal for biryani and pulao.",
+    variants: [
+      { label: "1 kg", price: 135, mrp: 160 },
+      { label: "5 kg", price: 640, mrp: 750 },
+    ],
+  },
+  {
+    id: "kolam-rice",
+    name: "Daily Kolam Rice",
+    unit: "5 kg",
+    price: 360,
+    mrp: 410,
+    category: "Atta & Rice",
+    rating: 4.6,
+    reviews: 95,
+    description:
+      "Everyday soft-cooking Wada Kolam rice, clean and stone-free.",
+    variants: [
+      { label: "1 kg", price: 76, mrp: 88 },
+      { label: "5 kg", price: 360, mrp: 410 },
+    ],
+  },
+  {
+    id: "toor-dal",
+    name: "Unpolished Toor Dal",
+    unit: "1 kg",
+    price: 168,
+    mrp: 195,
+    category: "Atta & Rice",
+    rating: 4.8,
+    reviews: 162,
+    section: "trending",
+    description:
+      "Naturally unpolished toor dal packed with protein for daily dal tadka.",
+    variants: [
+      { label: "500 g", price: 88, mrp: 102 },
+      { label: "1 kg", price: 168, mrp: 195 },
+    ],
+  },
+  {
+    id: "moong-dal",
+    name: "Yellow Moong Dal",
+    unit: "1 kg",
+    price: 145,
+    mrp: 165,
+    category: "Atta & Rice",
+    rating: 4.6,
+    reviews: 74,
+    description: "Light, easy-to-digest yellow moong dal for khichdi and dal.",
+    variants: [
+      { label: "500 g", price: 76, mrp: 86 },
+      { label: "1 kg", price: 145, mrp: 165 },
+    ],
+  },
+  {
+    id: "chana-besan",
+    name: "Fine Chana Besan",
+    unit: "500 g",
+    price: 62,
+    mrp: 72,
+    category: "Atta & Rice",
+    rating: 4.7,
+    reviews: 88,
+    description: "Freshly milled chana dal besan for pakodas, kadhi, and sweets.",
+    variants: [
+      { label: "500 g", price: 62, mrp: 72 },
+      { label: "1 kg", price: 118, mrp: 138 },
+    ],
+  },
+
+  // Oil & Refine
+  {
+    id: "mustard-oil",
+    name: "Kachi Ghani Mustard Oil",
+    unit: "1 L",
+    price: 175,
+    mrp: 205,
+    category: "Oil & Refine",
+    rating: 4.9,
+    reviews: 230,
+    section: "bestseller",
+    description:
+      "Cold-pressed pure mustard oil with authentic pungency for Indian cooking.",
+    variants: [
+      { label: "1 L", price: 175, mrp: 205 },
+      { label: "5 L Jar", price: 845, mrp: 990 },
+    ],
+  },
+  {
+    id: "sunflower-refine",
+    name: "Sunflower Refine Oil",
+    unit: "1 L",
+    price: 148,
+    mrp: 175,
+    category: "Oil & Refine",
+    rating: 4.7,
+    reviews: 185,
+    section: "trending",
+    description:
+      "Light refined sunflower oil fortified with Vitamin A & D for everyday frying.",
+    variants: [
+      { label: "1 L Pouch", price: 148, mrp: 175 },
+      { label: "5 L Tin", price: 725, mrp: 850 },
+    ],
+  },
+  {
+    id: "soybean-refine",
+    name: "Soybean Refine Oil",
+    unit: "1 L",
+    price: 138,
+    mrp: 162,
+    category: "Oil & Refine",
+    rating: 4.6,
+    reviews: 110,
+    description:
+      "Pure refined soybean oil, neutral taste and great for daily meals.",
+    variants: [
+      { label: "1 L Pouch", price: 138, mrp: 162 },
+      { label: "5 L Jar", price: 675, mrp: 790 },
+    ],
+  },
+  {
+    id: "desi-ghee",
+    name: "Pure Cow Desi Ghee",
+    unit: "500 ml",
+    price: 345,
+    mrp: 395,
+    category: "Oil & Refine",
+    rating: 4.9,
+    reviews: 192,
+    section: "trending",
+    description: "Danedar pure cow ghee with rich traditional aroma.",
+    variants: [
+      { label: "500 ml", price: 345, mrp: 395 },
+      { label: "1 L Jar", price: 670, mrp: 775 },
+    ],
+  },
+
+  // Sabun & Care
+  {
+    id: "bathing-sabun",
+    name: "Herbal Bathing Sabun",
+    unit: "4 × 100 g",
+    price: 136,
+    mrp: 160,
+    category: "Sabun & Care",
+    rating: 4.8,
+    reviews: 140,
+    section: "bestseller",
+    description:
+      "Gentle herbal bathing soap enriched with neem and tulsi for fresh skin.",
+    variants: [
+      { label: "1 pc (100 g)", price: 36, mrp: 42 },
+      { label: "4 pcs Pack", price: 136, mrp: 160 },
+    ],
+  },
+  {
+    id: "washing-sabun",
+    name: "Clothes Washing Sabun Bar",
+    unit: "4 × 150 g",
+    price: 60,
+    mrp: 72,
+    category: "Sabun & Care",
+    rating: 4.7,
+    reviews: 128,
+    section: "trending",
+    description:
+      "High-foam laundry sabun bar that removes tough collar and cuff stains.",
+    variants: [
+      { label: "1 Bar", price: 16, mrp: 20 },
+      { label: "4 Bars Pack", price: 60, mrp: 72 },
+    ],
+  },
+  {
+    id: "detergent-powder",
+    name: "Front Load Detergent",
+    unit: "1 kg",
+    price: 195,
+    mrp: 230,
+    category: "Sabun & Care",
+    rating: 4.7,
+    reviews: 115,
+    description:
+      "Deep-clean washing powder safe for both bucket wash and washing machines.",
+    variants: [
+      { label: "1 kg", price: 195, mrp: 230 },
+      { label: "2 kg", price: 375, mrp: 445 },
+    ],
+  },
+  {
+    id: "dishwash-gel",
+    name: "Lemon Dishwash Gel",
+    unit: "500 ml",
+    price: 110,
+    mrp: 130,
+    category: "Sabun & Care",
+    rating: 4.8,
+    reviews: 98,
+    description:
+      "Concentrated lemon power gel that cuts grease cleanly with 1 spoon.",
+    variants: [
+      { label: "250 ml", price: 58, mrp: 68 },
+      { label: "500 ml", price: 110, mrp: 130 },
+    ],
+  },
+  {
+    id: "floor-cleaner",
+    name: "Citrus Floor Cleaner",
+    unit: "1 L",
+    price: 145,
+    mrp: 175,
+    category: "Sabun & Care",
+    rating: 4.6,
+    reviews: 76,
+    description: "Kills 99.9% germs and leaves a fresh citrus fragrance.",
+    variants: [
+      { label: "500 ml", price: 78, mrp: 95 },
+      { label: "1 L", price: 145, mrp: 175 },
+    ],
+  },
+
+  // Dairy & Chai
+  {
+    id: "full-cream-milk",
+    name: "Full Cream Fresh Milk",
+    unit: "500 ml",
+    price: 34,
+    mrp: 36,
+    category: "Dairy & Chai",
+    rating: 4.9,
+    reviews: 310,
+    section: "bestseller",
+    description: "Thick, creamy farm-fresh milk delivered chilled every morning.",
+    variants: [
+      { label: "500 ml", price: 34, mrp: 36 },
+      { label: "1 L", price: 66, mrp: 72 },
+    ],
+  },
+  {
+    id: "malai-paneer",
+    name: "Fresh Malai Paneer",
+    unit: "200 g",
+    price: 92,
+    mrp: 105,
+    category: "Dairy & Chai",
+    rating: 4.8,
+    reviews: 154,
+    description: "Soft, crumbly fresh paneer made from pure milk.",
+    variants: [
+      { label: "200 g", price: 92, mrp: 105 },
+      { label: "500 g", price: 220, mrp: 255 },
+    ],
+  },
+  {
+    id: "assam-tea",
+    name: "Assam CTC Leaf Tea",
+    unit: "250 g",
+    price: 140,
+    mrp: 165,
+    category: "Dairy & Chai",
+    rating: 4.8,
+    reviews: 178,
+    section: "trending",
+    description: "Strong kadak Assam CTC tea leaves for your morning chai.",
+    variants: [
+      { label: "250 g", price: 140, mrp: 165 },
+      { label: "500 g", price: 270, mrp: 320 },
+    ],
+  },
+  {
+    id: "filter-coffee",
+    name: "Instant Filter Coffee",
+    unit: "50 g",
+    price: 155,
+    mrp: 180,
+    category: "Dairy & Chai",
+    rating: 4.7,
+    reviews: 82,
+    description: "Rich roasted coffee blend for hot or cold coffee.",
+    variants: [
+      { label: "50 g", price: 155, mrp: 180 },
+      { label: "100 g", price: 295, mrp: 345 },
+    ],
+  },
+
+  // Snacks
+  {
+    id: "bikaneri-bhujia",
+    name: "Bikaneri Bhujia",
+    unit: "200 g",
+    price: 58,
+    mrp: 68,
+    category: "Snacks",
+    rating: 4.7,
+    reviews: 132,
+    section: "trending",
+    description: "Crispy, spiced Bikaneri moth-bean bhujia for tea-time.",
+    variants: [
+      { label: "200 g", price: 58, mrp: 68 },
+      { label: "400 g", price: 110, mrp: 130 },
+    ],
+  },
+  {
+    id: "masala-noodles",
+    name: "2-Min Masala Noodles",
+    unit: "4-pack",
+    price: 56,
+    mrp: 64,
+    category: "Snacks",
+    rating: 4.8,
+    reviews: 245,
+    section: "bestseller",
+    description: "Everyone's favourite instant masala noodles family pack.",
+    variants: [
+      { label: "4-pack", price: 56, mrp: 64 },
+      { label: "8-pack", price: 108, mrp: 125 },
+    ],
+  },
+  {
+    id: "digestive-biscuits",
+    name: "Digestive Biscuits",
+    unit: "250 g",
+    price: 45,
+    mrp: 52,
+    category: "Snacks",
+    rating: 4.6,
+    reviews: 91,
+    description: "High-fibre whole wheat digestive biscuits.",
+    variants: [
+      { label: "250 g", price: 45, mrp: 52 },
+      { label: "500 g", price: 86, mrp: 100 },
+    ],
+  },
+]
